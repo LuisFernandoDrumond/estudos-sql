@@ -1,0 +1,16 @@
+# Arquivos gerados pelo Python
+__pycache__/
+*.pyc
+.venv/
+
+# Bancos de dados criados localmente
+*.db
+*.sqlite
+
+# Arquivos de editores
+.idea/
+.vscode/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
